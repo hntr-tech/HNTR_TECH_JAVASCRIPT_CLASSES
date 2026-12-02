@@ -10,3 +10,5 @@ console.log(students.age)
 console.log(students.isEnrolled)
 console.log(students.isFemale)
 console.log(students.courses)
+
+console.log("Fourth testing"); 

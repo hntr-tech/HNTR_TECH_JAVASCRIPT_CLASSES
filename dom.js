@@ -34,3 +34,6 @@ note1.style.backgroundColor = "pink";
 const note2 = document.querySelector(".note2"); 
 note2.style.color = "blue"; 
 note2.style.backgroundColor = "black"; 
+
+
+console.log("Second testing"); 

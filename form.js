@@ -19,3 +19,5 @@ document.querySelector("#hiBtn").addEventListener("click", ()=>{
     output4.textContent = `Your name is: ${input4.value}`
     output5.textContent = `Your name is: ${input5.value}`
 });
+
+console.log("Third testing");
