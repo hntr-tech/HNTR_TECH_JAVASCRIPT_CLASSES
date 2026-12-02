@@ -1,0 +1,17 @@
+body{
+    font-family: Arial, sans-serif;
+    padding: 20px;
+
+    transition: 
+    background-color 0.3s ease, 
+    color 0.3s ease;
+}
+
+.changBtn{
+    background-color: blue;
+}
+
+body.dark{
+    background-color: black;
+    color: white;
+}
