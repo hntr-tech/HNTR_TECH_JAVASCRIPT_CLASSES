@@ -125,3 +125,6 @@ const results = products.filter(p => p.name.toLowerCase().includes(p.name.toLowe
 console.log(cheap); 
 console.log(available); 
 console.log(results);  
+
+
+console.log("This is me testing to git");
