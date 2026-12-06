@@ -27,6 +27,8 @@ const products = [
 
  {name: "Rice", price: 45000, instock: true},
 
+ {name: "Rice", price: 55000, instock: true},
+
  {name: "Beans", price: 12000, instock: false},
 
  {name: "Garri", price: 8000, instock: true},
@@ -119,12 +121,46 @@ const products = [
 // console.log(populatedCities); 
 
 
-const cheap = products.filter(p => p.price <10000); 
-const available = products.filter(p => p.instock); 
-const results = products.filter(p => p.name.toLowerCase().includes(p.name.toLowerCase())); 
-console.log(cheap); 
-console.log(available); 
-console.log(results);  
+// const cheap = products.filter(p => p.price <10000); 
+// const available = products.filter(p => p.instock); 
+// const results = products.filter(p => p.name.toLowerCase().includes(p.name.toLowerCase())); 
+// console.log(cheap); 
+// console.log(available); 
+// console.log(results);  
 
 
-console.log("This is me testing to git");
+// console.log("This is me testing to git");
+
+// const findProduct = products.find((p) => p.name === "Rice");
+// console.log(findProduct); 
+
+// const findMillet = products.find((p) => p.name === "Millet");
+// console.log(findMillet); 
+
+// //findIndex
+// const findIndexofProduct = products.findIndex((p) => p.name === "Rice"); 
+// console.log(findIndexofProduct); 
+
+// const findIndexofProduct1 = products.findIndex((p) => p.name === "Millet"); 
+// console.log(findIndexofProduct1);
+
+
+const myNumbers = [10, 15, 20, 25, 30, 35, 40, 45, 50];
+
+console.log(myNumbers[0], myNumbers[8]); 
+console.log(myNumbers.push(55));
+console.log(myNumbers); 
+console.log(myNumbers.pop());
+console.log(myNumbers.unshift(5)); 
+console.log(myNumbers);
+const myMultiplication = myNumbers.forEach(p => {console.log(p * 3)});
+console.log(myMultiplication); 
+const myMultiplication2 = myNumbers.map(p => {return p * 2}); 
+console.log(myMultiplication2);
+const filterNum = myNumbers.filter(p => p > 25); 
+console.log(filterNum);
+const findNum = myNumbers.find(p => p > 30); 
+console.log(findNum);
+const findIndexofNum = myNumbers.findIndex(p => p > 30); 
+console.log(findIndexofNum);
+console.log(myNumbers); 
